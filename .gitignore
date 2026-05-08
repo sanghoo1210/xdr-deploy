@@ -1,0 +1,27 @@
+# Generated certificates / keys
+*.pem
+*.key
+*.crt
+*.csr
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+*.token
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

@@ -1,0 +1,11 @@
+server:
+  host: 192.168.46.129
+  port: 5044
+
+auth:
+  token: "<GENERATED_BY_setup-agent.sh>"
+
+logs:
+  collect:
+    - /var/log/syslog
+    - /var/log/auth.log
